@@ -1,0 +1,12 @@
+.env
+node_modules/
+models/
+output/
+projects/
+vendor/
+tools/
+ref/
+ideas/
+__pycache__/
+remotion/node_modules/
+remotion/out/

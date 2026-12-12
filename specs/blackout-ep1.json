@@ -1,0 +1,241 @@
+{
+  "title": "Ep 1 - I Spent $500,000 on an Off-Grid Cabin",
+  "slug": "blackout-ep1",
+  "layout": "anim",
+  "background": {
+    "type": "procedural",
+    "style": "liquid"
+  },
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz",
+  "ttsProvider": "edge",
+  "music": "epic",
+  "musicVolume": 0.1,
+  "imageProvider": "pollinations",
+  "imageStyle": "flat 2D vector infographic illustration, side cross-section view showing underground soil layers, simple cartoon characters, clean bold shapes, bright flat colors, no text, vertical 9:16",
+  "hookCard": {
+    "type": "title",
+    "text": "180 DAYS\nUNTIL THE BLACKOUT"
+  },
+  "hud": {
+    "leftTitle": "UNTIL BLACKOUT",
+    "rightTitle": "BUDGET"
+  },
+  "theme": {
+    "font": "Anton",
+    "highlight": "#FFC400",
+    "accent": "#FF3B30"
+  },
+  "wordsPerCaption": 3,
+  "captionStyle": "pop",
+  "segments": [
+    {
+      "text": "In exactly 180 days, a solar storm will knock out every power grid on Earth. And you're the only one who knows.",
+      "emphasis": [
+        "180",
+        "Earth"
+      ],
+      "hud": {
+        "left": "180 DAYS"
+      },
+      "sfx": "boom",
+      "anim": "intro"
+    },
+    {
+      "text": "So you sell your apartment, your car, and your stocks. That's 500,000 dollars, for you, your brother, and your cat.",
+      "emphasis": [
+        "500,000",
+        "cat"
+      ],
+      "hud": {
+        "right": "$500,000"
+      },
+      "sfx": "cash",
+      "anim": "money"
+    },
+    {
+      "text": "Step one, the land. Forty acres in the hills, three hours from the nearest city. High ground, so floods can't reach you.",
+      "emphasis": [
+        "forty",
+        "acres",
+        "High"
+      ],
+      "hud": {
+        "left": "174 DAYS",
+        "right": "$380,000",
+        "delta": "-$120,000",
+        "label": "1. LAND"
+      },
+      "sfx": "ding",
+      "anim": "land"
+    },
+    {
+      "text": "You pick a south-facing slope, for winter sun, and right next to it, a natural spring. Water you'll never have to pump.",
+      "emphasis": [
+        "south-facing",
+        "spring"
+      ],
+      "hud": {
+        "label": "2. THE SITE"
+      },
+      "anim": "site"
+    },
+    {
+      "text": "Then you rent an excavator, and cut straight into the hill. 40 feet wide, 12 feet deep.",
+      "emphasis": [
+        "40",
+        "12"
+      ],
+      "hud": {
+        "left": "168 DAYS",
+        "right": "$371,000",
+        "delta": "-$9,000",
+        "label": "3. DIG"
+      },
+      "sfx": "boom",
+      "anim": "dig"
+    },
+    {
+      "text": "Why underground? Because the earth stays around 55 degrees all year. Free heating in winter, free cooling in summer.",
+      "emphasis": [
+        "55",
+        "Free"
+      ],
+      "anim": "temp"
+    },
+    {
+      "text": "First the footing. Gravel, a drain pipe all around it, and 10 inches of reinforced concrete.",
+      "emphasis": [
+        "10",
+        "drain"
+      ],
+      "hud": {
+        "left": "151 DAYS",
+        "right": "$329,000",
+        "delta": "-$42,000",
+        "label": "4. FOUNDATION"
+      },
+      "sfx": "click",
+      "anim": "foundation"
+    },
+    {
+      "text": "The walls hold back tons of soil, so you build them from concrete blocks, filled solid with more concrete and steel.",
+      "emphasis": [
+        "tons",
+        "solid"
+      ],
+      "hud": {
+        "left": "139 DAYS",
+        "right": "$291,000",
+        "delta": "-$38,000",
+        "label": "5. WALLS"
+      },
+      "anim": "walls"
+    },
+    {
+      "text": "Then the secret. Two layers of waterproofing, then foam insulation, and then you bury three walls completely.",
+      "emphasis": [
+        "three",
+        "bury"
+      ],
+      "hud": {
+        "delta": "-$14,000",
+        "right": "$277,000"
+      },
+      "sfx": "whoosh",
+      "anim": "wrap"
+    },
+    {
+      "text": "Only the south wall stays open. Huge triple-pane windows, to soak up the sun all winter long.",
+      "emphasis": [
+        "south",
+        "triple-pane"
+      ],
+      "hud": {
+        "left": "126 DAYS",
+        "right": "$249,000",
+        "delta": "-$28,000",
+        "label": "6. WINDOWS"
+      },
+      "anim": "windows"
+    },
+    {
+      "text": "The roof has to carry two feet of wet dirt. So it's steel beams, a concrete deck, and a living roof of grass on top.",
+      "emphasis": [
+        "two",
+        "grass"
+      ],
+      "hud": {
+        "left": "118 DAYS",
+        "right": "$197,000",
+        "delta": "-$52,000",
+        "label": "7. ROOF"
+      },
+      "sfx": "boom",
+      "anim": "roof"
+    },
+    {
+      "text": "From the outside, it just looks like a hill. Nobody driving by would ever know you're there.",
+      "emphasis": [
+        "hill",
+        "never"
+      ],
+      "sticker": "🤫",
+      "anim": "hidden"
+    },
+    {
+      "text": "Inside, a wood stove in the middle. Bedrooms in the back, and a pantry dug even deeper, into the cold rock.",
+      "emphasis": [
+        "wood",
+        "stove",
+        "pantry"
+      ],
+      "hud": {
+        "left": "112 DAYS",
+        "right": "$171,000",
+        "delta": "-$26,000",
+        "label": "8. INSIDE"
+      },
+      "anim": "inside"
+    },
+    {
+      "text": "Day 68. The cabin is done. 329,000 dollars spent, and 112 days until the lights go out.",
+      "emphasis": [
+        "329,000",
+        "112"
+      ],
+      "hud": {
+        "label": "DAY 68: DONE"
+      },
+      "sfx": "ding",
+      "anim": "done"
+    },
+    {
+      "text": "But there's one big problem. When the grid dies, so do the water pumps. How do you keep three lives alive? Subscribe. That's episode two.",
+      "emphasis": [
+        "water",
+        "episode",
+        "two"
+      ],
+      "hud": {
+        "label": "NEXT: WATER"
+      },
+      "sfx": "riser",
+      "anim": "next"
+    }
+  ],
+  "caption": "Ep 1/6 — A solar storm kills every power grid in 180 days. I spent $500,000 preparing. ☀️⚡ Fictional AI-made series.",
+  "hashtags": [
+    "#survival",
+    "#offgrid",
+    "#prepper",
+    "#series",
+    "#whatif",
+    "#fyp"
+  ],
+  "outroSfx": "ding",
+  "hookBoom": true,
+  "aiDisclosure": true,
+  "resume": true
+}

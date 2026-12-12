@@ -1,0 +1,17 @@
+{
+  "ffmpeg": "auto",
+  "ffprobe": "auto",
+  "yt-dlp": "auto",
+  "whisper_cli": "tools/whisper/Release/whisper-cli.exe",
+  "whisper_model": "models/ggml-base.en.bin",
+  "whisper_dtw": "base.en",
+  "tts_provider": "edge",
+  "default_voice": "en-US-AndrewMultilingualNeural",
+  "default_rate": "+12%",
+  "image_provider": "pollinations",
+  "remotion_dir": "remotion",
+  "projects_dir": "projects",
+  "output_dir": "output",
+  "crf": 17,
+  "concurrency": null
+}

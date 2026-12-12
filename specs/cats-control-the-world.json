@@ -1,0 +1,100 @@
+{
+  "title": "Your cat is secretly running the world",
+  "slug": "cats-control-the-world",
+  "format": "brainrot",
+  "platform": "tiktok",
+  "layout": "split",
+  "background": {
+    "type": "procedural",
+    "style": "parkour"
+  },
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+14%",
+  "music": "quirky",
+  "musicVolume": 0.12,
+  "imageStyle": "hyper-detailed digital art, vibrant saturated colors, dramatic cinematic lighting, funny absurd meme energy",
+  "hookCard": {
+    "type": "title",
+    "text": "Cats are running the world"
+  },
+  "theme": {
+    "font": "Anton",
+    "highlight": "#FFE600",
+    "accent": "#FF2D55"
+  },
+  "segments": [
+    {
+      "text": "Your cat is not your pet. You are ITS employee.",
+      "image": "a smug orange tabby cat in a tiny business suit sitting behind a giant office desk, looking down at a nervous human employee holding paperwork",
+      "emphasis": [
+        "employee"
+      ],
+      "sticker": "💀"
+    },
+    {
+      "text": "Think about it. You feed it. You clean its bathroom. You pay rent for a house it sleeps in all day.",
+      "image": "an exhausted human scooping a litter box while a cat wearing glasses supervises with a clipboard",
+      "emphasis": [
+        "rent",
+        "bathroom"
+      ],
+      "meme": "unpaid intern"
+    },
+    {
+      "text": "Ancient Egyptians built temples for them. Cats never forgot that energy.",
+      "image": "giant golden cat statue in an ancient egyptian temple, crowds of people bowing, epic cinematic god rays",
+      "emphasis": [
+        "temples",
+        "energy"
+      ],
+      "sticker": "👑",
+      "sfx": "riser"
+    },
+    {
+      "text": "Every time your cat knocks a glass off the table, it is running a loyalty test. And you keep failing.",
+      "image": "a cat pushing a glass of water off a kitchen table, glass shattering mid-air in slow motion, dramatic lighting",
+      "emphasis": [
+        "loyalty",
+        "failing"
+      ],
+      "sticker": "😭",
+      "sfx": "glitch"
+    },
+    {
+      "text": "Those 3 AM zoomies? A secret meeting with every cat in your neighborhood.",
+      "image": "a secret midnight council of cats around a round table under a single spotlight, conspiracy board with red strings and photos of humans",
+      "emphasis": [
+        "secret",
+        "meeting"
+      ],
+      "meme": "cat council"
+    },
+    {
+      "text": "And the plan is working. Look at you. You are watching a cat video right now.",
+      "image": "a cat wearing sunglasses sitting on a throne made of cat food cans, evil villain laugh, neon purple lights",
+      "emphasis": [
+        "working",
+        "now"
+      ],
+      "sticker": "😈",
+      "sfx": "boom"
+    },
+    {
+      "text": "Follow before your cat finds out you know.",
+      "image": "a cat staring suspiciously straight at the camera through a gap in a door, eerie close up",
+      "emphasis": [
+        "follow"
+      ],
+      "sticker": "👀"
+    }
+  ],
+  "caption": "your cat has been planning this since ancient egypt 😼 (satire, obviously... or is it)",
+  "hashtags": [
+    "#cats",
+    "#catsoftiktok",
+    "#brainrot",
+    "#funny",
+    "#conspiracy"
+  ],
+  "resume": true
+}

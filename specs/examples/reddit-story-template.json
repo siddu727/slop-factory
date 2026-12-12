@@ -1,0 +1,31 @@
+{
+  "title": "My coworker labeled his yogurt and started a war",
+  "slug": "example-reddit-yogurt-war",
+  "format": "reddit-story",
+  "layout": "bgOnly",
+  "background": {"type": "video", "category": "minecraft"},
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+12%",
+  "music": "chill",
+  "musicVolume": 0.1,
+  "wordsPerCaption": 2,
+  "theme": {"font": "Montserrat", "highlight": "#3CFF6B", "accent": "#FFD400"},
+  "hookCard": {
+    "type": "reddit",
+    "subreddit": "r/WorkplaceStories",
+    "username": "u/throwaway_breakroom",
+    "title": "AITA for starting a full-blown office war over a labeled yogurt?",
+    "upvotes": "38.4k",
+    "comments": "2.9k"
+  },
+  "segments": [
+    {"text": "AITA for starting a full-blown office war over a labeled yogurt?"},
+    {"text": "So my coworker Greg labels EVERYTHING in the office fridge. His name, the date, and a warning.", "emphasis": ["everything"]},
+    {"text": "One day his yogurt says: if you eat this, I will know.", "emphasis": ["know"], "sfx": "riser"},
+    {"text": "I did not eat it. But someone did. And Greg installed a camera.", "emphasis": ["camera"], "sfx": "boom"},
+    {"text": "Here is the twist. The footage showed Greg eating his own yogurt at 2 AM. Sleepwalking.", "emphasis": ["Greg", "sleepwalking"], "sfx": "bass_drop"},
+    {"text": "I printed a screenshot and taped it to the fridge. Now HR wants to talk to me. AITA?", "emphasis": ["HR"]}
+  ],
+  "caption": "would you have printed it?? (fictional story)",
+  "hashtags": ["#redditstories", "#aita", "#workstories", "#storytime"]
+}
